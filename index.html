@@ -4,8 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Free Sephora & Shein Gift Cards</title>
+    
     <link rel="stylesheet" href="all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
     
     <script type="text/javascript">
         var zXOKK_dwp_ZpnVjc={"it":4621952,"key":"f6230"};
@@ -24,172 +25,137 @@
             --secondary: #00c9ff;
             --accent: #ff5e8e;
             --dark: #1a2530;
-            --glass-bg: rgba(255, 255, 255, 0.4);
-            --glass-border: rgba(255, 255, 255, 0.5);
-            --glass-shadow: rgba(31, 38, 135, 0.07);
+            --light: #fff7fc;
+            --green: #2bde73;
         }
 
         body {
             font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, var(--light) 0%, #f0f4ff 100%);
             color: #333;
             line-height: 1.6;
             overflow-x: hidden;
             min-height: 100vh;
-            background: linear-gradient(135deg, #fff7fc 0%, #f0f4ff 100%);
-            position: relative;
-        }
-
-        .bg-shapes {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100vw;
-            height: 100vh;
-            z-index: -1;
-            overflow: hidden;
-        }
-
-        .shape {
-            position: absolute;
-            border-radius: 50%;
-            filter: blur(80px);
-            opacity: 0.6;
-            animation: float 12s infinite alternate;
-        }
-
-        .shape-1 {
-            width: 400px;
-            height: 400px;
-            background: var(--primary);
-            top: -10%;
-            left: -10%;
-        }
-
-        .shape-2 {
-            width: 500px;
-            height: 500px;
-            background: var(--secondary);
-            bottom: -15%;
-            right: -10%;
-            animation-duration: 15s;
-            animation-direction: alternate-reverse;
-        }
-
-        .shape-3 {
-            width: 300px;
-            height: 300px;
-            background: var(--accent);
-            top: 40%;
-            left: 40%;
-            animation-duration: 10s;
-        }
-
-        @keyframes float {
-            0% { transform: translate(0, 0) scale(1); }
-            100% { transform: translate(30px, 50px) scale(1.1); }
         }
 
         header {
-            padding: 20px 5%;
             position: sticky;
             top: 0;
             z-index: 100;
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+            padding: 15px 5%;
         }
 
         .nav-container {
             display: flex;
             align-items: center;
             justify-content: space-between;
-            max-width: 1200px;
+            max-width: 1300px;
             margin: 0 auto;
         }
 
         .logo {
             font-family: 'Montserrat', sans-serif;
             font-size: 2rem;
-            font-weight: 800;
+            font-weight: 900;
+            letter-spacing: -0.5px;
             color: var(--dark);
         }
 
         .logo span {
-            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            background: linear-gradient(45deg, var(--primary), var(--accent));
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
 
+        .header-btn {
+            background: linear-gradient(45deg, var(--secondary), var(--green));
+            color: white;
+            border: none;
+            padding: 12px 28px;
+            font-size: 1rem;
+            font-weight: 700;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(43, 222, 115, 0.3);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .header-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(43, 222, 115, 0.4);
+        }
+
         .hero {
             text-align: center;
-            padding: 80px 20px 40px;
-            max-width: 1000px;
+            padding: 60px 20px 40px;
+            max-width: 900px;
             margin: 0 auto;
         }
 
         .hero h1 {
             font-family: 'Montserrat', sans-serif;
-            font-size: 3.5rem;
+            font-size: 3.2rem;
             margin-bottom: 20px;
-            background: linear-gradient(45deg, var(--primary), var(--secondary));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
+            color: var(--dark);
             line-height: 1.2;
         }
 
         .hero p {
             font-size: 1.2rem;
             color: #555;
-            margin-bottom: 40px;
-        }
-
-        .glass-box {
-            background: var(--glass-bg);
-            backdrop-filter: blur(15px);
-            -webkit-backdrop-filter: blur(15px);
-            border: 1px solid var(--glass-border);
-            border-radius: 30px;
-            box-shadow: 0 8px 32px var(--glass-shadow);
+            margin-bottom: 30px;
         }
 
         .countdown {
+            background: white;
+            border-radius: 20px;
             padding: 20px;
-            max-width: 450px;
+            max-width: 400px;
             margin: 0 auto;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
         }
 
         .countdown-text {
-            font-weight: 600;
+            font-weight: 700;
             color: var(--primary);
-            margin-bottom: 15px;
+            margin-bottom: 12px;
             font-size: 1.1rem;
         }
 
         .countdown-timer {
             display: flex;
             justify-content: center;
-            gap: 15px;
+            gap: 12px;
         }
 
         .timer-unit {
-            background: rgba(255, 255, 255, 0.5);
-            padding: 10px 15px;
-            border-radius: 15px;
-            min-width: 80px;
-            border: 1px solid rgba(255, 255, 255, 0.6);
+            background: #f8f9fa;
+            padding: 12px;
+            border-radius: 12px;
+            min-width: 70px;
+            border: 1px solid #eee;
         }
 
         .timer-value {
-            font-size: 2rem;
-            font-weight: 700;
+            font-size: 1.8rem;
+            font-weight: 800;
             color: var(--dark);
+            line-height: 1;
         }
 
         .timer-label {
-            font-size: 0.8rem;
+            font-size: 0.75rem;
             font-weight: 600;
-            color: #666;
+            color: #888;
+            margin-top: 5px;
         }
 
         .gift-cards {
@@ -197,55 +163,70 @@
             flex-wrap: wrap;
             justify-content: center;
             gap: 40px;
-            padding: 20px 5% 80px;
-            max-width: 1200px;
+            padding: 20px 5% 70px;
+            max-width: 1300px;
             margin: 0 auto;
         }
 
         .card {
+            background: white;
+            border-radius: 25px;
             width: 100%;
             max-width: 450px;
-            padding: 35px;
-            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            overflow: hidden;
             display: flex;
             flex-direction: column;
-            align-items: center;
-            text-align: center;
         }
 
         .card:hover {
-            transform: translateY(-15px);
+            transform: translateY(-8px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
         }
 
-        .card h2 {
+        .card-header {
+            padding: 30px 30px 20px;
+            text-align: center;
+        }
+
+        .card-header h2 {
             font-family: 'Montserrat', sans-serif;
             font-size: 2.2rem;
             margin-bottom: 5px;
         }
 
-        .card.sephora h2 { color: var(--primary); }
-        .card.shein h2 { color: #ff3e80; }
+        .sephora-title { color: var(--primary); }
+        .shein-title { color: #ff3e80; }
 
         .card-subtitle {
             font-size: 1.1rem;
             color: #666;
-            margin-bottom: 25px;
             font-weight: 500;
         }
 
         .card-image {
             width: 100%;
-            margin-bottom: 25px;
+            padding: 0 30px;
+            display: flex;
+            justify-content: center;
         }
 
         .card-image img {
             width: 100%;
-            max-width: 320px;
-            border-radius: 20px;
-            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
         }
 
-        .card p {
+        .card-body {
+            padding: 25px 30px 35px;
+            text-align: center;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-body p {
             color: #555;
             margin-bottom: 20px;
             font-size: 1.05rem;
@@ -253,74 +234,52 @@
 
         .card-features {
             text-align: left;
-            width: 100%;
-            margin-bottom: 30px;
+            margin: 0 0 30px 0;
             list-style: none;
+            flex-grow: 1;
         }
 
         .card-features li {
-            margin-bottom: 15px;
+            margin-bottom: 12px;
             display: flex;
             align-items: center;
-            font-weight: 500;
             color: #444;
+            font-weight: 500;
         }
 
         .card-features i {
-            color: var(--secondary);
+            color: var(--accent);
             margin-right: 12px;
-            font-size: 1.3rem;
+            font-size: 1.2rem;
         }
 
-        .btn-glass {
-            padding: 16px 40px;
+        .claim-btn {
+            background: linear-gradient(45deg, var(--secondary), var(--green));
+            color: white;
+            border: none;
+            padding: 18px 40px;
             font-size: 1.2rem;
             font-weight: 700;
             border-radius: 50px;
             cursor: pointer;
-            border: none;
-            color: white;
             transition: all 0.3s ease;
+            box-shadow: 0 8px 20px rgba(43, 222, 115, 0.3);
             display: inline-flex;
             align-items: center;
+            justify-content: center;
             gap: 10px;
-            font-family: 'Poppins', sans-serif;
-            backdrop-filter: blur(8px);
-            -webkit-backdrop-filter: blur(8px);
-            border-top: 1px solid rgba(255, 255, 255, 0.6);
-            border-left: 1px solid rgba(255, 255, 255, 0.6);
+            width: 100%;
         }
 
-        .btn-glass:hover {
-            transform: translateY(-3px) scale(1.02);
-        }
-
-        .btn-glass:active {
-            transform: translateY(1px);
-        }
-
-        .btn-sephora {
-            background: rgba(255, 46, 99, 0.85);
-            box-shadow: 0 8px 25px rgba(255, 46, 99, 0.4);
-        }
-
-        .btn-shein {
-            background: rgba(0, 201, 255, 0.85);
-            box-shadow: 0 8px 25px rgba(0, 201, 255, 0.4);
-        }
-
-        .btn-header {
-            background: rgba(43, 222, 115, 0.85);
-            box-shadow: 0 8px 25px rgba(43, 222, 115, 0.4);
-            padding: 12px 30px;
-            font-size: 1rem;
+        .claim-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 25px rgba(43, 222, 115, 0.4);
         }
 
         .features {
-            padding: 60px 5%;
+            background: white;
+            padding: 70px 5%;
             text-align: center;
-            position: relative;
-            z-index: 10;
         }
 
         .features h2 {
@@ -343,25 +302,84 @@
             flex: 1;
             min-width: 280px;
             padding: 40px 30px;
+            background: #fdfdfd;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+            border: 1px solid #f0f0f0;
             transition: transform 0.3s;
         }
 
         .feature:hover {
-            transform: translateY(-10px);
+            transform: translateY(-5px);
         }
 
         .feature i {
             font-size: 2.5rem;
-            background: linear-gradient(45deg, var(--primary), var(--secondary));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
+            color: var(--accent);
             margin-bottom: 20px;
         }
 
         .feature h3 {
             font-size: 1.4rem;
-            margin-bottom: 15px;
-            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--dark);
+        }
+
+        .feature p {
+            color: #666;
+        }
+
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 50px 20px 30px;
+        }
+
+        .social-icons {
+            margin-bottom: 25px;
+        }
+
+        .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            margin: 0 10px;
+            color: white;
+            transition: all 0.3s;
+            font-size: 1.2rem;
+        }
+
+        .social-icons a:hover {
+            background: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-bottom: 25px;
+        }
+
+        .footer-links a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .copyright {
+            color: rgba(255,255,255,0.5);
+            font-size: 0.9rem;
         }
 
         .modal-overlay {
@@ -371,22 +389,32 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background-color: rgba(0, 0, 0, 0.4);
-            backdrop-filter: blur(8px);
-            -webkit-backdrop-filter: blur(8px);
+            background-color: rgba(0, 0, 0, 0.6);
             z-index: 1000;
             align-items: center;
             justify-content: center;
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
         }
 
         .modal-container {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            border-radius: 25px;
             width: 90%;
-            max-width: 550px;
+            max-width: 500px;
             padding: 40px 30px;
             text-align: center;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
             position: relative;
-            animation: modalIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-            background: rgba(255, 255, 255, 0.65);
+            animation: popIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        @keyframes popIn {
+            0% { transform: scale(0.8); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
         }
 
         .close-modal {
@@ -395,8 +423,9 @@
             right: 20px;
             font-size: 2rem;
             cursor: pointer;
-            color: #555;
+            color: #888;
             transition: color 0.3s;
+            line-height: 1;
         }
 
         .close-modal:hover {
@@ -411,8 +440,8 @@
         }
 
         .modal-container p {
+            color: #555;
             font-size: 1.1rem;
-            color: #444;
             margin-bottom: 25px;
         }
 
@@ -420,138 +449,74 @@
             display: flex;
             justify-content: center;
             margin: 30px 0;
+            gap: 8px;
         }
 
         .loader-dot {
-            width: 14px;
-            height: 14px;
+            width: 12px;
+            height: 12px;
             background: var(--primary);
             border-radius: 50%;
-            margin: 0 6px;
-            animation: loader 1.2s infinite ease-in-out;
+            animation: bounce 0.6s infinite alternate;
         }
 
         .loader-dot:nth-child(2) { background: var(--secondary); animation-delay: 0.2s; }
-        .loader-dot:nth-child(3) { background: var(--accent); animation-delay: 0.4s; }
+        .loader-dot:nth-child(3) { background: var(--green); animation-delay: 0.4s; }
+
+        @keyframes bounce {
+            from { transform: translateY(0); }
+            to { transform: translateY(-12px); }
+        }
 
         .progress-bar {
-            height: 10px;
-            background: rgba(255, 255, 255, 0.5);
-            border: 1px solid rgba(255, 255, 255, 0.8);
-            border-radius: 20px;
-            margin: 20px 0;
+            height: 8px;
+            background: #eee;
+            border-radius: 10px;
+            margin: 25px 0;
             overflow: hidden;
         }
 
         .progress {
             height: 100%;
-            background: linear-gradient(to right, var(--secondary), var(--primary));
+            background: linear-gradient(to right, var(--secondary), var(--green));
             width: 0%;
             transition: width 3s linear;
-            border-radius: 20px;
         }
 
-        .final-btn {
-            background: rgba(43, 222, 115, 0.85);
-            box-shadow: 0 8px 25px rgba(43, 222, 115, 0.4);
-            margin-top: 20px;
-            width: 100%;
-            justify-content: center;
-        }
-
-        footer {
-            text-align: center;
-            padding: 40px 20px;
-            color: #666;
-            background: rgba(255, 255, 255, 0.2);
-            backdrop-filter: blur(10px);
-            border-top: 1px solid rgba(255, 255, 255, 0.4);
-        }
-
-        .social-icons {
-            margin: 20px 0;
-        }
-
-        .social-icons a {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 45px;
-            height: 45px;
-            background: var(--glass-bg);
-            border: 1px solid var(--glass-border);
-            border-radius: 50%;
-            margin: 0 10px;
-            color: var(--dark);
-            transition: all 0.3s;
-            font-size: 1.2rem;
-        }
-
-        .social-icons a:hover {
-            background: var(--primary);
+        .verification-btn {
+            background: linear-gradient(45deg, var(--primary), var(--accent));
             color: white;
-            transform: translateY(-5px);
+            border: none;
+            padding: 16px 30px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            border-radius: 50px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 15px;
+            box-shadow: 0 8px 20px rgba(255, 46, 99, 0.3);
+            transition: transform 0.3s;
         }
 
-        .footer-links {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 25px;
-            margin: 20px 0;
-        }
-
-        .footer-links a {
-            color: #555;
-            text-decoration: none;
-            font-weight: 500;
-            transition: color 0.3s;
-        }
-
-        .footer-links a:hover {
-            color: var(--primary);
-        }
-
-        @keyframes loader {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-15px); }
-        }
-
-        @keyframes modalIn {
-            0% { transform: scale(0.9) translateY(20px); opacity: 0; }
-            100% { transform: scale(1) translateY(0); opacity: 1; }
-        }
-
-        .confetti {
-            position: absolute;
-            width: 10px;
-            height: 10px;
-            border-radius: 50%;
-            z-index: 2000;
+        .verification-btn:hover {
+            transform: translateY(-2px);
         }
 
         @media (max-width: 768px) {
-            .hero h1 { font-size: 2.5rem; }
-            .card { padding: 25px; }
-            .card h2 { font-size: 1.8rem; }
-            .btn-glass { padding: 14px 30px; font-size: 1.1rem; }
-            .timer-unit { min-width: 65px; padding: 8px 10px; }
+            .hero h1 { font-size: 2.4rem; }
+            .card-header h2 { font-size: 1.9rem; }
+            .header-btn { padding: 10px 20px; font-size: 0.95rem; }
+            .timer-unit { min-width: 60px; padding: 10px; }
             .timer-value { font-size: 1.5rem; }
         }
     </style>
 </head>
 <body>
 
-    <div class="bg-shapes">
-        <div class="shape shape-1"></div>
-        <div class="shape shape-2"></div>
-        <div class="shape shape-3"></div>
-    </div>
-
     <header>
         <div class="nav-container">
             <div class="logo">Gift<span>Magic</span></div>
-            <button class="btn-glass btn-header" onclick="openModal('both')">
+            <button class="header-btn" onclick="openModal('both')">
                 <i class="fas fa-gift"></i> Claim Now
             </button>
         </div>
@@ -559,9 +524,9 @@
 
     <section class="hero">
         <h1>Unlock FREE Sephora & Shein Gift Cards!</h1>
-        <p>Treat yourself to luxury beauty products and trendy fashion without spending a dime. Claim your gift cards now - limited time offer!</p>
+        <p>Treat yourself to luxury beauty products and trendy fashion without spending a dime. Claim your gift cards now before the offer expires!</p>
         
-        <div class="countdown glass-box">
+        <div class="countdown">
             <div class="countdown-text">Offer ends in:</div>
             <div class="countdown-timer">
                 <div class="timer-unit">
@@ -581,57 +546,65 @@
     </section>
 
     <section class="gift-cards">
-        <div class="card glass-box sephora">
-            <h2>Sephora</h2>
-            <div class="card-subtitle">Up to $150 value</div>
-            <div class="card-image">
-                <img src="images/579936154.png" alt="Sephora Gift Card">
+        <div class="card">
+            <div class="card-header">
+                <h2 class="sephora-title">Sephora</h2>
+                <div class="card-subtitle">Up to $150 value</div>
             </div>
-            <p>Discover thousands of beauty products from luxury brands. Your free gift card unlocks:</p>
-            <ul class="card-features">
-                <li><i class="fas fa-check-circle"></i> Premium skincare & makeup</li>
-                <li><i class="fas fa-check-circle"></i> Exclusive fragrance collections</li>
-                <li><i class="fas fa-check-circle"></i> Professional beauty tools</li>
-                <li><i class="fas fa-check-circle"></i> Free shipping on orders</li>
-            </ul>
-            <button class="btn-glass btn-sephora" onclick="openModal('sephora')">
-                <i class="fas fa-gift"></i> Claim Sephora
-            </button>
+            <div class="card-image">
+                <img src="579936154.png" alt="Sephora Gift Card">
+            </div>
+            <div class="card-body">
+                <p>Discover thousands of beauty products from luxury brands. Your free gift card unlocks:</p>
+                <ul class="card-features">
+                    <li><i class="fas fa-check-circle"></i> Premium skincare & makeup</li>
+                    <li><i class="fas fa-check-circle"></i> Exclusive fragrance collections</li>
+                    <li><i class="fas fa-check-circle"></i> Professional beauty tools</li>
+                    <li><i class="fas fa-check-circle"></i> Free shipping on orders</li>
+                </ul>
+                <button class="claim-btn" onclick="openModal('sephora')">
+                    <i class="fas fa-gift"></i> Claim Sephora Card
+                </button>
+            </div>
         </div>
 
-        <div class="card glass-box shein">
-            <h2>Shein</h2>
-            <div class="card-subtitle">Up to $150 value</div>
-            <div class="card-image">
-                <img src="images/108786830.png" alt="Shein Gift Card">
+        <div class="card">
+            <div class="card-header">
+                <h2 class="shein-title">Shein</h2>
+                <div class="card-subtitle">Up to $150 value</div>
             </div>
-            <p>Refresh your wardrobe with the latest fashion trends. Your free gift card includes:</p>
-            <ul class="card-features">
-                <li><i class="fas fa-check-circle"></i> Trendy clothing & accessories</li>
-                <li><i class="fas fa-check-circle"></i> Shoes & bags for every occasion</li>
-                <li><i class="fas fa-check-circle"></i> Home & lifestyle products</li>
-                <li><i class="fas fa-check-circle"></i> Express shipping options</li>
-            </ul>
-            <button class="btn-glass btn-shein" onclick="openModal('shein')">
-                <i class="fas fa-gift"></i> Claim Shein
-            </button>
+            <div class="card-image">
+                <img src="108786830.png" alt="Shein Gift Card">
+            </div>
+            <div class="card-body">
+                <p>Refresh your wardrobe with the latest fashion trends. Your free gift card includes:</p>
+                <ul class="card-features">
+                    <li><i class="fas fa-check-circle"></i> Trendy clothing & accessories</li>
+                    <li><i class="fas fa-check-circle"></i> Shoes & bags for every occasion</li>
+                    <li><i class="fas fa-check-circle"></i> Home & lifestyle products</li>
+                    <li><i class="fas fa-check-circle"></i> Express shipping options</li>
+                </ul>
+                <button class="claim-btn" onclick="openModal('shein')">
+                    <i class="fas fa-gift"></i> Claim Shein Card
+                </button>
+            </div>
         </div>
     </section>
 
     <section class="features">
         <h2>Why You'll Love This</h2>
         <div class="feature-grid">
-            <div class="feature glass-box">
+            <div class="feature">
                 <i class="fas fa-tag"></i>
                 <h3>100% Free</h3>
                 <p>No hidden fees or payments required. Your gift card is completely free!</p>
             </div>
-            <div class="feature glass-box">
+            <div class="feature">
                 <i class="fas fa-bolt"></i>
                 <h3>Instant Delivery</h3>
                 <p>Receive your digital gift card code instantly after claiming.</p>
             </div>
-            <div class="feature glass-box">
+            <div class="feature">
                 <i class="fas fa-shopping-bag"></i>
                 <h3>No Restrictions</h3>
                 <p>Buy anything from Sephora or Shein - no limitations!</p>
@@ -639,11 +612,11 @@
         </div>
     </section>
 
-    <div class="modal-overlay" id="claimModal">
-        <div class="modal-container glass-box">
-            <span class="close-modal" onclick="closeModal('claimModal')">×</span>
-            <h3 id="modalTitle">Your Gift Card is Ready!</h3>
-            <p id="modalMessage">We're preparing your exclusive gift card. This will just take a moment...</p>
+    <div class="modal-overlay" id="loadingModal">
+        <div class="modal-container">
+            <span class="close-modal" onclick="closeModal('loadingModal')">×</span>
+            <h3 id="modalTitle">Preparing Gift Card</h3>
+            <p id="modalMessage">Please wait while we generate your unique code...</p>
             
             <div class="loader">
                 <div class="loader-dot"></div>
@@ -659,11 +632,11 @@
         </div>
     </div>
 
-    <div class="modal-overlay" id="verificationModal">
-        <div class="modal-container glass-box">
-            <span class="close-modal" onclick="closeModal('verificationModal')">×</span>
-            <h3 style="color: var(--primary);">Human Verification Required</h3>
-            <p>Please complete a quick verification to access your gift card code. This prevents bot abuse.</p>
+    <div class="modal-overlay" id="lockerModal">
+        <div class="modal-container">
+            <span class="close-modal" onclick="closeModal('lockerModal')">×</span>
+            <h3 style="color: var(--primary);">Human Verification</h3>
+            <p>Your gift card is ready! Please complete a quick verification to access your code. This helps us prevent bots.</p>
             
             <div class="loader" style="margin: 20px auto;">
                 <div class="loader-dot"></div>
@@ -671,8 +644,8 @@
                 <div class="loader-dot"></div>
             </div>
             
-            <button class="btn-glass final-btn" onclick="triggerLocker()">
-                <i class="fas fa-shield-alt"></i> Verify & Claim Now
+            <button class="verification-btn" onclick="openLocker()">
+                Verify & Claim Now
             </button>
         </div>
     </div>
@@ -690,13 +663,13 @@
             <a href="#">Contact Us</a>
             <a href="#">FAQs</a>
         </div>
-        <p>© 2026 GiftMagic. All rights reserved.</p>
-        <p style="font-size: 0.85rem; margin-top: 10px; opacity: 0.8;">This is an independent offer and not affiliated with Sephora or Shein.</p>
+        <p class="copyright">© 2026 GiftMagic. All rights reserved.</p>
+        <p class="copyright" style="margin-top: 10px;">This is an independent offer and not affiliated with Sephora or Shein.</p>
     </footer>
 
     <script>
         function openModal(cardType) {
-            const modal = document.getElementById('claimModal');
+            const modal = document.getElementById('loadingModal');
             const title = document.getElementById('modalTitle');
             const message = document.getElementById('modalMessage');
             const countdownEl = document.getElementById('countdown');
@@ -706,18 +679,17 @@
             progress.style.width = '0%';
             
             if(cardType === 'sephora') {
-                title.textContent = 'Claim Your Sephora Card!';
+                title.textContent = 'Claim Sephora Card';
                 message.textContent = 'Preparing your $150 Sephora gift card...';
             } else if(cardType === 'shein') {
-                title.textContent = 'Claim Your Shein Card!';
+                title.textContent = 'Claim Shein Card';
                 message.textContent = 'Preparing your $150 Shein gift card...';
             } else {
-                title.textContent = 'Claim Your Gift Cards!';
-                message.textContent = 'Preparing your Sephora & Shein gift cards...';
+                title.textContent = 'Claim Gift Cards';
+                message.textContent = 'Preparing your exclusive gift cards...';
             }
             
             modal.style.display = 'flex';
-            createConfetti();
             
             setTimeout(() => { progress.style.width = '100%'; }, 50);
             
@@ -735,8 +707,8 @@
                     clearInterval(interval);
                     textEl.textContent = 'Securing connection...';
                     setTimeout(() => {
-                        closeModal('claimModal');
-                        document.getElementById('verificationModal').style.display = 'flex';
+                        closeModal('loadingModal');
+                        document.getElementById('lockerModal').style.display = 'flex';
                     }, 800);
                 }
             }, 1000);
@@ -746,35 +718,11 @@
             document.getElementById(id).style.display = 'none';
         }
 
-        function triggerLocker() {
+        function openLocker() {
             if (typeof _Hj === 'function') {
                 _Hj();
             } else {
                 window.location.reload();
-            }
-        }
-
-        function createConfetti() {
-            const colors = ['#ff5e8e', '#00c9ff', '#2bde73', '#ffeb3b', '#ff2e63'];
-            for (let i = 0; i < 60; i++) {
-                const conf = document.createElement('div');
-                conf.className = 'confetti';
-                conf.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
-                conf.style.left = Math.random() * 100 + 'vw';
-                conf.style.top = '-10px';
-                
-                const duration = Math.random() * 3 + 2;
-                conf.style.animation = `fall ${duration}s linear forwards`;
-                
-                if(!document.getElementById('confetti-style')) {
-                    const style = document.createElement('style');
-                    style.id = 'confetti-style';
-                    style.textContent = `@keyframes fall { 0% { transform: translateY(0) rotate(0deg); opacity: 1; } 100% { transform: translateY(100vh) rotate(720deg); opacity: 0; } }`;
-                    document.head.appendChild(style);
-                }
-                
-                document.body.appendChild(conf);
-                setTimeout(() => conf.remove(), duration * 1000);
             }
         }
 
@@ -784,7 +732,17 @@
             let s = parseInt(document.getElementById('seconds').textContent);
             
             s--;
-            if (s < 0) { s = 59; m--; if (m < 0) { m = 59; h--; if (h < 0) { h = 0; m = 0; s = 0; } } }
+            if (s < 0) { 
+                s = 59; 
+                m--; 
+                if (m < 0) { 
+                    m = 59; 
+                    h--; 
+                    if (h < 0) { 
+                        h = 0; m = 0; s = 0; 
+                    } 
+                } 
+            }
             
             document.getElementById('hours').textContent = h.toString().padStart(2, '0');
             document.getElementById('minutes').textContent = m.toString().padStart(2, '0');
